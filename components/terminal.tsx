@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 const terminalContent = [
   "$ whoami",
-  "frontend_engineer",
+  "senior_frontend_engineer",
   "",
   "$ cat about.txt",
   "Developer and avid adventurer",
